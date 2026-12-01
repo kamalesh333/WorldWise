@@ -1,0 +1,7 @@
+{
+  "extends": "react-app",
+  "parserOptions": {
+    "ecmaVersion": "latest",
+    "sourceType": "module"
+  }
+}
